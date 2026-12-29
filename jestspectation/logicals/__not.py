@@ -10,12 +10,15 @@ from ..__jestspectation_base import JestspectationBase
 class Not(JestspectationBase):
     """
     Match the negative of the given matcher
+
+    Examples:
+        >>> from jestspectation import Any, Not
+        >>> 42 == Not(Any(str))
+        True
     """
 
     def __init__(self, matcher: object) -> None:
         """
-        Match the negative of the given matcher
-
         For example:
 
         ```py

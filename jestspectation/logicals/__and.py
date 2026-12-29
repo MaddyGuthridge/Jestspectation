@@ -11,12 +11,16 @@ from ..__util import safe_diff_wrapper, sub_diff_delegate
 class And(JestspectationBase):
     """
     Match all of the given matchers
+
+    Examples:
+        >>> from jestspectation import And, Any, Not
+        >>> nonempty_text = And(Any(str), Not(""))
+        >>> "Paris" == nonempty_text
+        True
     """
 
     def __init__(self, *matchers: object) -> None:
         """
-        Match all of the given matchers
-
         For example:
 
         ```py

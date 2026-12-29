@@ -11,12 +11,15 @@ from ..__util import safe_diff_wrapper, sub_diff_delegate
 class Or(JestspectationBase):
     """
     Match at least one of the given matchers
+
+    Examples:
+        >>> from jestspectation import Or
+        >>> "archived" == Or("ready", "archived")
+        True
     """
 
     def __init__(self, *matchers: object) -> None:
         """
-        Match at least one of the given matchers
-
         For example:
 
         ```py

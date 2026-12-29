@@ -2,56 +2,35 @@
 
 ## `Any`
 
-::: jestspectation.Any.__init__
-
-```py
->>> import jestspectation as expect
->>> "Ada" == expect.Any(str)
-True
-
-```
+::: jestspectation.Any
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `Anything`
 
-::: jestspectation.Anything.__init__
-
-```py
->>> None == expect.Anything()
-True
-
-```
+::: jestspectation.Anything
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `FloatApprox`
 
-::: jestspectation.FloatApprox.__init__
-
-```py
->>> 105 == expect.FloatApprox(100, percent=5)
-True
->>> 106 == expect.FloatApprox(100, percent=5)
-False
-
-```
+::: jestspectation.FloatApprox
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `Equals`
 
-::: jestspectation.Equals.__init__
-
-```py
->>> ["tea", "coffee"] == expect.Equals(["tea", "coffee"])
-True
-
-```
+::: jestspectation.Equals
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `Is`
 
-::: jestspectation.Is.__init__
-
-```py
->>> drinks = ["tea", "coffee"]
->>> drinks == expect.Is(drinks)
-True
->>> ["tea", "coffee"] == expect.Is(drinks)
-False
-
-```
+::: jestspectation.Is
+    options:
+      merge_init_into_class: true
+      members: false

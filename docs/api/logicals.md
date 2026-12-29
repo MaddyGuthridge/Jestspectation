@@ -4,45 +4,28 @@ Logical matchers can be used to logically combine other matchers.
 
 ## `Not`
 
-::: jestspectation.logicals.Not.__init__
-
-```py
->>> import jestspectation as expect
->>> 42 == expect.Not(expect.Any(str))
-True
-
-```
+::: jestspectation.logicals.Not
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `And`
 
-::: jestspectation.logicals.And.__init__
-
-```py
->>> nonempty_text = expect.And(expect.Any(str), expect.Not(""))
->>> "Paris" == nonempty_text
-True
-
-```
+::: jestspectation.logicals.And
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `Or`
 
-::: jestspectation.logicals.Or.__init__
-
-```py
->>> "archived" == expect.Or("ready", "archived")
-True
-
-```
+::: jestspectation.logicals.Or
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `Xor`
 
-::: jestspectation.logicals.Xor.__init__
-
-```py
->>> mode = expect.Xor(expect.StringContaining("r"), expect.StringContaining("w"))
->>> "r" == mode
-True
->>> "rw" == mode
-False
-
-```
+::: jestspectation.logicals.Xor
+    options:
+      merge_init_into_class: true
+      members: false

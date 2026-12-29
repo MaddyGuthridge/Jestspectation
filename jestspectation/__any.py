@@ -9,12 +9,15 @@ from .__util import get_object_type_name, get_type_name, safe_diff_wrapper
 class Any(JestspectationBase):
     """
     Matches any object that is an instance of the given type
+
+    Examples:
+        >>> from jestspectation import Any
+        >>> "Ada" == Any(str)
+        True
     """
 
     def __init__(self, match_type: type) -> None:
         """
-        Matches any object that is an instance of the given type
-
         Args:
             match_type (type): type to match
         """
@@ -37,7 +40,12 @@ class Any(JestspectationBase):
 
 class Anything(JestspectationBase):
     """
-    Matches any Python object
+    Use this matcher when a value may be any Python object, including None.
+
+    Examples:
+        >>> from jestspectation import Anything
+        >>> None == Anything()
+        True
     """
 
     def __init__(self) -> None:

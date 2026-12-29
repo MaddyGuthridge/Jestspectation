@@ -50,7 +50,7 @@ module-name = "jestspectation"
 module-root = ""
 
 [tool.pytest.ini_options]
-addopts = '--doctest-glob="README.md" --doctest-glob="docs/**.md"'
+addopts = '--doctest-modules --doctest-glob="README.md" --doctest-glob="docs/**.md"'
 
 [tool.mypy]
 check_untyped_defs = true

@@ -2,94 +2,63 @@
 
 ## `DictContainingKeys`
 
-::: jestspectation.DictContainingKeys.__init__
-
-```py
->>> import jestspectation as expect
->>> {"name": "Ada", "active": True} == expect.DictContainingKeys({"name"})
-True
-
-```
+::: jestspectation.DictContainingKeys
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `DictContainingValues`
 
-::: jestspectation.DictContainingValues.__init__
-
-```py
->>> {"name": "Ada", "city": "Paris"} == expect.DictContainingValues(["Paris"])
-True
-
-```
+::: jestspectation.DictContainingValues
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `DictContainingItems`
 
-::: jestspectation.DictContainingItems.__init__
-
-```py
->>> {"id": 123, "active": True} == expect.DictContainingItems({"id": 123})
-True
-
-```
+::: jestspectation.DictContainingItems
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ListContaining`
 
-::: jestspectation.ListContaining.__init__
-
-```py
->>> ["blue", "red", "green"] == expect.ListContaining(["green", "blue"])
-True
-
-```
+::: jestspectation.ListContaining
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ListContainingOnly`
 
-::: jestspectation.ListContainingOnly.__init__
-
-```py
->>> [1, 2, 1] == expect.ListContainingOnly([2, 1, 1])
-True
->>> [1, 2, 1] == expect.ListContainingOnly([2, 1])
-False
-
-```
+::: jestspectation.ListContainingOnly
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ListOfLength`
 
-::: jestspectation.ListOfLength.__init__
-
-```py
->>> ["red", "green", "blue"] == expect.ListOfLength(3)
-True
-
-```
+::: jestspectation.ListOfLength
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `SetContaining`
 
-::: jestspectation.SetContaining.__init__
-
-```py
->>> {"read", "write"} == expect.SetContaining({"read"})
-True
-
-```
+::: jestspectation.SetContaining
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ObjectContainingProperties`
 
-::: jestspectation.ObjectContainingProperties.__init__
-
-```py
->>> from types import SimpleNamespace
->>> SimpleNamespace(x=3, y=4) == expect.ObjectContainingProperties({"x"})
-True
-
-```
+::: jestspectation.ObjectContainingProperties
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ObjectContainingItems`
 
-::: jestspectation.ObjectContainingItems.__init__
-
-```py
->>> SimpleNamespace(x=3, y=4) == expect.ObjectContainingItems({"x": 3})
-True
-
-```
+::: jestspectation.ObjectContainingItems
+    options:
+      merge_init_into_class: true
+      members: false
