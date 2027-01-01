@@ -73,6 +73,10 @@ class Equals(JestspectationBase):
         """
         self.__value = value
 
+    @property
+    def _value(self) -> object:
+        return self.__value
+
     def __repr__(self) -> str:
         return f"Equals({self.__value})"
 

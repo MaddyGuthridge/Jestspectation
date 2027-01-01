@@ -27,15 +27,14 @@ pip install jestspectation
 
 ## Usage with Pytest
 
-The library can be used as a pytest plugin, which can give access to much more
-detailed error messages when assertions fail.
-
-This should result in output similar to the following
+Run `pytest -p jestspectation.pytest` to explain failed comparisons with
+Jestspectation matchers. For example:
 
 ```txt
     def test_goodbye():
 >       assert 1 == expect.Any(float)
-E       assert Type mismatch
+E       assert 1 == Any(float)
+E         Type mismatch
 E         Expected any object of type float
 E         Received 1 (int)
 ```
@@ -48,11 +47,13 @@ by wrapping the expected values in an `Equals`. For example:
 >       assert expect.Equals([1, 2, 3, 4]) == [1, 2, 3, 5, 6]
 E       assert [1, 2, 3, 4] == [1, 2, 3, 5, 6]
 E         !! [3] 4 == 5
-E            Value mismatch
-E            Expected 4
-E            Received 5
 E         ++ [4] 6
 ```
+
+For nested values, the path points to the difference. For example,
+`!! ['users'][0]['id'] 1 == 2` highlights the first user's ID.
+`++` marks an extra item and `--` marks a missing one. Use `-v` for the full
+comparison and separate expected and received values for scalar mismatches.
 
 To automatically use Jestspectation's diff parsing, you can configure
 Jestspectation.
