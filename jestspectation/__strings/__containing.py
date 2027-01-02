@@ -11,13 +11,19 @@ class StringContaining(JestspectationBase):
     Matches any string that contains the given substring
 
     Examples:
-        >>> from jestspectation import StringContaining
-        >>> "File saved: draft.txt" == StringContaining("saved")
-        True
+
+    ```pycon
+    >>> from jestspectation import StringContaining
+    >>> "File saved: draft.txt" == StringContaining("saved")
+    True
+
+    ```
     """
 
     def __init__(self, substring: str) -> None:
         """
+        Matches any string that contains the given substring
+
         Args:
             substring (str): string that should be contained within other
                 object

@@ -18,9 +18,13 @@ class LinesLike(JestspectationBase):
     lines. Empty lines are ignored.
 
     Examples:
-        >>> from jestspectation import LinesLike
-        >>> "READY\n\nDONE\n" == LinesLike(["ready", "done"])
-        True
+
+    ```pycon
+    >>> from jestspectation import LinesLike
+    >>> "READY\n\nDONE\n" == LinesLike(["ready", "done"])
+    True
+
+    ```
     """
 
     def __create_match_list(self, lines: list[str]) -> list[TextLike]:
@@ -82,6 +86,9 @@ class LinesLike(JestspectationBase):
         strip_lines: bool = False,
     ) -> None:
         """
+        Matches text similar to the given text, but can display diffs of
+        multiple lines. Empty lines are ignored.
+
         Args:
             lines (list[str]): text to match
             ignore_case (bool, optional): whether to ignore the case of

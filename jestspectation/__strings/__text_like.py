@@ -15,9 +15,13 @@ class TextLike(JestspectationBase):
     Can ignore case, and sequences of characters.
 
     Examples:
-        >>> from jestspectation import TextLike
-        >>> " DONE! " == TextLike("done", strip=True, ignored_sequences=["!"])
-        True
+
+    ```pycon
+    >>> from jestspectation import TextLike
+    >>> " DONE! " == TextLike("done", strip=True, ignored_sequences=["!"])
+    True
+
+    ```
     """
 
     def __simplify_text(self, text: str) -> str:
@@ -38,6 +42,10 @@ class TextLike(JestspectationBase):
         strip: bool = False,
     ) -> None:
         """
+        Matches text that is similar to the given text.
+
+        Can ignore case, and sequences of characters.
+
         Args:
             text (str): text to match
             ignore_case (bool, optional): whether to ignore the case of

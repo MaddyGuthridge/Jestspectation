@@ -37,11 +37,14 @@ plugins:
             show_root_toc_entry: false
 
 markdown_extensions:
+  - pymdownx.highlight:
+      pygments_lang_class: true
+  - pymdownx.superfences
   - toc:
       title: Contents
       toc_depth: 2
 
-# extra_css:
-#   - stylesheets/extra.css
+extra_css:
+  - stylesheets/examples.css
 
 docs_dir: docs

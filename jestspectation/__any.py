@@ -11,13 +11,19 @@ class Any(JestspectationBase):
     Matches any object that is an instance of the given type
 
     Examples:
-        >>> from jestspectation import Any
-        >>> "Ada" == Any(str)
-        True
+
+    ```pycon
+    >>> from jestspectation import Any
+    >>> "Ada" == Any(str)
+    True
+
+    ```
     """
 
     def __init__(self, match_type: type) -> None:
         """
+        Matches any object that is an instance of the given type
+
         Args:
             match_type (type): type to match
         """
@@ -43,9 +49,13 @@ class Anything(JestspectationBase):
     Use this matcher when a value may be any Python object, including None.
 
     Examples:
-        >>> from jestspectation import Anything
-        >>> None == Anything()
-        True
+
+    ```pycon
+    >>> from jestspectation import Anything
+    >>> None == Anything()
+    True
+
+    ```
     """
 
     def __init__(self) -> None:

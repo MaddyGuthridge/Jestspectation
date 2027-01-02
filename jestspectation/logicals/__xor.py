@@ -13,16 +13,22 @@ class Xor(JestspectationBase):
     Match exactly one of the given matchers
 
     Examples:
-        >>> from jestspectation import StringContaining, Xor
-        >>> mode = Xor(StringContaining("r"), StringContaining("w"))
-        >>> "r" == mode
-        True
-        >>> "rw" == mode
-        False
+
+    ```pycon
+    >>> from jestspectation import StringContaining, Xor
+    >>> mode = Xor(StringContaining("r"), StringContaining("w"))
+    >>> "r" == mode
+    True
+    >>> "rw" == mode
+    False
+
+    ```
     """
 
     def __init__(self, *matchers: object) -> None:
         """
+        Match exactly one of the given matchers
+
         For example:
 
         ```py
