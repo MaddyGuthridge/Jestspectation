@@ -2,16 +2,28 @@
 
 ## `StringContaining`
 
-::: jestspectation.StringContaining.__init__
+::: jestspectation.StringContaining
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `LinesLike`
 
-::: jestspectation.LinesLike.__init__
+::: jestspectation.LinesLike
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `TextLike`
 
-::: jestspectation.TextLike.__init__
+::: jestspectation.TextLike
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `StringMatchingRegex`
 
-::: jestspectation.StringMatchingRegex.__init__
+::: jestspectation.StringMatchingRegex
+    options:
+      merge_init_into_class: true
+      members: false

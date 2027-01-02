@@ -4,16 +4,28 @@ Logical matchers can be used to logically combine other matchers.
 
 ## `Not`
 
-::: jestspectation.logicals.Not.__init__
+::: jestspectation.logicals.Not
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `And`
 
-::: jestspectation.logicals.And.__init__
+::: jestspectation.logicals.And
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `Or`
 
-::: jestspectation.logicals.Or.__init__
+::: jestspectation.logicals.Or
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `Xor`
 
-::: jestspectation.logicals.Xor.__init__
+::: jestspectation.logicals.Xor
+    options:
+      merge_init_into_class: true
+      members: false

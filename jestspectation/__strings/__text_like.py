@@ -13,6 +13,15 @@ class TextLike(JestspectationBase):
     Matches text similar to the given text.
 
     Can ignore case, and sequences of characters.
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import TextLike
+    >>> " DONE! " == TextLike("done", strip=True, ignored_sequences=["!"])
+    True
+
+    ```
     """
 
     def __simplify_text(self, text: str) -> str:

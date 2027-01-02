@@ -162,6 +162,15 @@ class ListContaining(JestspectationContainer):
     Additional items are ignored.
 
     Compare with [`ListContainingOnly`][listcontainingonly].
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import ListContaining
+    >>> ["blue", "red", "green"] == ListContaining(["green", "blue"])
+    True
+
+    ```
     """
 
     def __init__(self, items: list) -> None:
@@ -197,6 +206,15 @@ class SetContaining(JestspectationContainer):
     """
     Matches any set containing at least all the given items.
     Additional items are ignored.
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import SetContaining
+    >>> {"read", "write"} == SetContaining({"read"})
+    True
+
+    ```
     """
 
     def __init__(self, items: set) -> None:
@@ -230,6 +248,15 @@ class DictContainingKeys(JestspectationContainer):
     """
     Matches any dictionary containing at least all the given keys.
     Additional items are ignored.
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import DictContainingKeys
+    >>> {"name": "Ada", "active": True} == DictContainingKeys({"name"})
+    True
+
+    ```
     """
 
     def __init__(self, keys: set) -> None:
@@ -263,6 +290,16 @@ class ObjectContainingProperties(JestspectationContainer):
     """
     Matches any object containing all the given properties. Note that this does
     not check property values - just the presence of those properties.
+
+    Examples:
+
+    ```pycon
+    >>> from types import SimpleNamespace
+    >>> from jestspectation import ObjectContainingProperties
+    >>> SimpleNamespace(x=3, y=4) == ObjectContainingProperties({"x"})
+    True
+
+    ```
     """
 
     def __init__(self, properties: set[str]) -> None:
@@ -298,6 +335,15 @@ class ObjectContainingProperties(JestspectationContainer):
 class DictContainingValues(JestspectationContainer):
     """
     Matches any dictionary containing all the given values
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import DictContainingValues
+    >>> {"name": "Ada", "city": "Paris"} == DictContainingValues(["Paris"])
+    True
+
+    ```
     """
 
     def __init__(self, values: list) -> None:
@@ -331,6 +377,15 @@ class DictContainingItems(JestspectationContainer):
     """
     Matches any dictionary containing all the given items, where an item is a
     key-value pair.
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import DictContainingItems
+    >>> {"id": 123, "active": True} == DictContainingItems({"id": 123})
+    True
+
+    ```
     """
 
     def __init__(self, items: dict) -> None:
@@ -395,6 +450,16 @@ class ObjectContainingItems(JestspectationContainer):
     """
     Matches any object containing all the given items, where an item is a
     property-value pair.
+
+    Examples:
+
+    ```pycon
+    >>> from types import SimpleNamespace
+    >>> from jestspectation import ObjectContainingItems
+    >>> SimpleNamespace(x=3, y=4) == ObjectContainingItems({"x": 3})
+    True
+
+    ```
     """
 
     def __init__(self, items: dict[str, Any]) -> None:
@@ -466,6 +531,15 @@ class ObjectContainingItems(JestspectationContainer):
 class ListOfLength(JestspectationBase):
     """
     Matches any list of the given length
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import ListOfLength
+    >>> ["red", "green", "blue"] == ListOfLength(3)
+    True
+
+    ```
     """
 
     def __init__(self, length: int) -> None:
@@ -511,6 +585,17 @@ class ListContainingOnly(JestspectationBase):
     order, and no additional items.
 
     Compare with [`ListContaining`][listcontaining].
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import ListContainingOnly
+    >>> [1, 2, 1] == ListContainingOnly([2, 1, 1])
+    True
+    >>> [1, 2, 1] == ListContainingOnly([2, 1])
+    False
+
+    ```
     """
 
     def __init__(self, items: list) -> None:

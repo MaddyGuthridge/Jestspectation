@@ -13,9 +13,18 @@ from .__text_like import TextLike
 
 
 class LinesLike(JestspectationBase):
-    """
+    r"""
     Matches text similar to the given text, but can display diffs of multiple
     lines. Empty lines are ignored.
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import LinesLike
+    >>> "READY\n\nDONE\n" == LinesLike(["ready", "done"])
+    True
+
+    ```
     """
 
     def __create_match_list(self, lines: list[str]) -> list[TextLike]:

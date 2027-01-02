@@ -9,6 +9,15 @@ from ..__util import safe_diff_wrapper
 class StringContaining(JestspectationBase):
     """
     Matches any string that contains the given substring
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import StringContaining
+    >>> "File saved: draft.txt" == StringContaining("saved")
+    True
+
+    ```
     """
 
     def __init__(self, substring: str) -> None:

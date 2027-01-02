@@ -2,36 +2,63 @@
 
 ## `DictContainingKeys`
 
-::: jestspectation.DictContainingKeys.__init__
+::: jestspectation.DictContainingKeys
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `DictContainingValues`
 
-::: jestspectation.DictContainingValues.__init__
+::: jestspectation.DictContainingValues
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `DictContainingItems`
 
-::: jestspectation.DictContainingItems.__init__
+::: jestspectation.DictContainingItems
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ListContaining`
 
-::: jestspectation.ListContaining.__init__
+::: jestspectation.ListContaining
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ListContainingOnly`
 
-::: jestspectation.ListContainingOnly.__init__
+::: jestspectation.ListContainingOnly
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ListOfLength`
 
-::: jestspectation.ListOfLength.__init__
+::: jestspectation.ListOfLength
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `SetContaining`
 
-::: jestspectation.SetContaining.__init__
+::: jestspectation.SetContaining
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ObjectContainingProperties`
 
-::: jestspectation.ObjectContainingProperties.__init__
+::: jestspectation.ObjectContainingProperties
+    options:
+      merge_init_into_class: true
+      members: false
 
 ## `ObjectContainingItems`
 
-::: jestspectation.ObjectContainingItems.__init__
+::: jestspectation.ObjectContainingItems
+    options:
+      merge_init_into_class: true
+      members: false

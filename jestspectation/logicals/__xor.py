@@ -11,6 +11,18 @@ from ..__util import safe_diff_wrapper, sub_diff_delegate
 class Xor(JestspectationBase):
     """
     Match exactly one of the given matchers
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import StringContaining, Xor
+    >>> mode = Xor(StringContaining("r"), StringContaining("w"))
+    >>> "r" == mode
+    True
+    >>> "rw" == mode
+    False
+
+    ```
     """
 
     def __init__(self, *matchers: object) -> None:

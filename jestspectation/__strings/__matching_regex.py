@@ -9,8 +9,19 @@ from ..__util import safe_diff_wrapper
 
 
 class StringMatchingRegex(JestspectationBase):
-    """
+    r"""
     Matches strings that match with the given regular expression.
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import StringMatchingRegex
+    >>> "ID: 42 (ready)" == StringMatchingRegex(r"ID: \d+")
+    True
+    >>> "Item ID: 42" == StringMatchingRegex(r"ID: \d+")
+    False
+
+    ```
     """
 
     def __init__(self, regex: str) -> None:

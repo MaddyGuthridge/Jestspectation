@@ -1,0 +1,12 @@
+/* Keep interactive examples indented on the site, not in editor hovers. */
+.md-typeset .doc-contents p:has(+ .language-pycon.highlight) {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.md-typeset .doc-contents p + .language-pycon.highlight {
+    margin-top: 0;
+    margin-inline-start: 4ch;
+}
+.md-typeset .doc-contents p + .language-pycon.highlight pre {
+    margin-top: 0;
+}

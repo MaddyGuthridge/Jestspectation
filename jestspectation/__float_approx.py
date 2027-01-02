@@ -9,6 +9,17 @@ from .__jestspectation_base import JestspectationBase
 class FloatApprox(JestspectationBase):
     """
     Float approximately equal
+
+    Examples:
+
+    ```pycon
+    >>> from jestspectation import FloatApprox
+    >>> 105 == FloatApprox(100, percent=5)
+    True
+    >>> 106 == FloatApprox(100, percent=5)
+    False
+
+    ```
     """
 
     def __init__(
